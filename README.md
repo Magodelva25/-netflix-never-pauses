@@ -16,7 +16,7 @@ A Chrome extension that prevents Netflix from pausing when you switch tabs. Keep
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/mango.dev.35/netflix-never-pauses.git
+   git clone https://github.com/Magodelva25/netflix-never-pauses
    ```
 
 2. Open Chrome and navigate to `chrome://extensions/`
