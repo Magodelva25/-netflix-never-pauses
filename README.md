@@ -49,6 +49,17 @@ The extension uses three key techniques:
 
 This extension does **not** collect, store, or transmit any user data. All functionality runs locally in your browser.
 
+## Disclaimer
+
+This extension is provided for **educational and personal use only**.
+
+- Not affiliated with Netflix, Inc.
+- Use at your own risk
+- May violate Netflix's Terms of Service
+- The developer assumes no liability for any consequences
+
+By using this software, you agree that you are solely responsible for any outcomes.
+
 ## License
 
 [MIT](LICENSE)
