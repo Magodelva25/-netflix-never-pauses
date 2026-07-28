@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Always Active Tab",
+  "version": "1.1",
+  "description": "Engaña a la página para que crea que la pestaña siempre está visible.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*.netflix.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.netflix.com/*"],
+      "js": ["inject.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    }
+  ]
+}
